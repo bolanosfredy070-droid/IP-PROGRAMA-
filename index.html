@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IP-PROGRAMA</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #07111f;
+  padding: 30px 15px;
+  border-bottom: 3px solid #e63946;
+}
+.logo {
+  color: #ff394b;
+  font-size: 48px;
+  font-weight: bold;
+}
+h1 { color: white; }
+main { padding: 30px 20px; }
+.card {
+  background: #1d2b40;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 20px auto;
+}
+input, button {
+  padding: 13px;
+  border-radius: 7px;
+  border: none;
+  font-size: 16px;
+  margin: 5px;
+}
+input { width: 85%; }
+button {
+  background: #e63946;
+  color: white;
+  cursor: pointer;
+}
+footer {
+  padding: 20px;
+  color: #bbb;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">IP</div>
+  <h1>IP-PROGRAMA</h1>
+  <p>INFORMACIÓN = PODER</p>
+</header>
+<main>
+  <div class="card">
+    <h2>¡Bienvenidos!</h2>
+    <p>Descubra el significado y origen de los nombres.</p>
+    <input id="nombre" placeholder="Escriba un nombre">
+    <br>
+    <button onclick="buscar()">Descubrir</button>
+    <p id="resultado"></p>
+  </div>
+</main>
+<footer>
+  © 2026 IP-PROGRAMA
+  <p>Conocimiento para todos.</p>
+</footer>
+<script>
+function buscar() {
+  let nombre = document.getElementById("nombre").value.trim();
+  if (!nombre) {
+    document.getElementById("resultado").textContent =
+      "Por favor, escriba un nombre.";
+    return;
+  }
+  document.getElementById("resultado").textContent =
+    "Gracias por consultar, " + nombre +
+    ". Próximamente encontrará aquí su significado y origen.";
+}
+</script>
+</body>
+</html>
